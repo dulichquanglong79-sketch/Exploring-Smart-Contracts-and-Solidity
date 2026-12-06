@@ -23,4 +23,4 @@ Solidity is a programming language used to develop smart contracts on Ethereum a
 I plan to improve my Solidity skills, develop practical smart contract projects, and contribute to open-source blockchain communities.
 
 **Building knowledge through practice and continuous learning!**
-# Exploring-Smart-Contracts-and-Solidity
+
