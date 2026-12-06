@@ -19,7 +19,4 @@ Solidity is a programming language used to develop smart contracts on Ethereum a
 - Learned how to compile contracts using Remix IDE.
 - Explored the process of deploying contracts to Base.
 
-### 5. Next Steps
-I plan to improve my Solidity skills, develop practical smart contract projects, and contribute to open-source blockchain communities.
-
 **Building knowledge through practice and continuous learning!**
